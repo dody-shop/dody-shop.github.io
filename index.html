@@ -507,12 +507,14 @@
         const directMsg = encodeURIComponent(`أهلاً DoDy Shop 🌸\nحابب أطلب المنتج ده:\n• ${p.name}\n• السعر: ${p.price} ج.م`);
         return `
           <article class="product-card">
-            <div class="img-box" onclick="window.zoomImg('${p.image}')">
+            <a href="product.html?id=${p.id}" class="img-box" style="display:block; text-decoration:none;">
               <span class="cat-tag">${p.category}</span>
               <img src="${p.image}" alt="${p.name}" loading="lazy">
-            </div>
+            </a>
             <div class="card-body">
-              <h3 class="product-name">${p.name}</h3>
+              <a href="product.html?id=${p.id}" style="text-decoration:none; color:inherit;">
+                <h3 class="product-name">${p.name}</h3>
+              </a>
               <p class="product-desc">${p.description}</p>
               <div class="card-footer">
                 <div class="price">${p.price} <small>ج.م</small></div>
