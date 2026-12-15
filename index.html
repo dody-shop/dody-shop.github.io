@@ -368,10 +368,50 @@
       margin-top: 40px;
     }
 
-    @media (max-width: 600px) {
-      .hero-card { flex-direction: column; text-align: center; }
-      .fb-link span { display: none; }
-    }
+   @media (max-width: 600px) {
+  .hero-card { flex-direction: column; text-align: center; }
+  .fb-link span { display: none; }
+
+  /* عرض منتجين جنب بعض على الموبايل */
+  .products-grid, #productsGrid, .grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  /* تقليل ارتفاع الصورة */
+  .img-box {
+    height: 150px;
+  }
+
+  /* تظبيط النصوص والمسافات جوه الكارت */
+  .card-body {
+    padding: 10px;
+    text-align: right;
+  }
+
+  .card-body h3 {
+    font-size: 0.9rem;
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .cat-tag {
+    font-size: 0.65rem;
+    padding: 3px 8px;
+    top: 8px;
+    right: 8px;
+  }
+
+  /* منع زرار السلة في الهيدر إنه يتقسم سطرين */
+  .cart-trigger {
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+}
   </style>
 </head>
 <body>
